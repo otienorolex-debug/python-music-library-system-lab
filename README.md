@@ -19,6 +19,27 @@ You're tasked with creating a Song class that not only represents individual son
 
 ## Instructions
 
+### Using the Song class
+
+Create a `Song` with its name, artist, and genre. Each new song updates the
+class-level library statistics:
+
+```python
+from lib.song import Song
+
+song = Song("Halo", "Beyonce", "Pop")
+print(song.name, song.artist, song.genre)
+print(Song.count)
+print(Song.artists)
+print(Song.genres)
+print(Song.genre_count)
+print(Song.artists_count)
+```
+
+`count` tracks the number of created songs. `artists` and `genres` contain
+unique values, while `genre_count` and `artists_count` map each genre or artist
+to its song total.
+
 ### Setup
 
 Before we begin coding, let's complete the initial setup for this lesson: 
